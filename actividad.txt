@@ -1,0 +1,12 @@
+- Crear la tabla de comentarios en la base de datos blogdb
+- Crear controlador con el CRUD de los comentarios
+- Crear las interacciones en la base de datos en el modelo
+- Crear las rutas necesarias par los comentarios
+- Minimo de ser un CRUD para la tbla de comentarios
+
+ACTIVIDAD 2 node.js
+-Crear la tabla de favoritos  comentarios en la base blogdb
+-crear controlador con el CRUD de los favoritos comentarios
+-crear las interacciones en la base de datos en el modelo
+-crear las rutas necesarias para los favoritos comentarios
+-minimo de ser un CRUD para lla tabla de favoritos comentarios
