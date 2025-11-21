@@ -13,24 +13,24 @@ export const getCommentById = async (id) => {
 };
 
 // Crear comentario
-export const createComment = async ({ post_id, user_id, content }) => {
+export const createComment = async ({ correo, usuario, contenido }) => {
   const [result] = await pool.query(
-    "INSERT INTO comments (post_id, user_id, content) VALUES (?, ?, ?)",
-    [post_id, user_id, content]
+    "INSERT INTO comments (correo, usuario, contenido) VALUES (?, ?, ?)",
+    [correo, usuario, contenido]
   );
 
   return {
     id: result.insertId,
-    post_id,
-    user_id,
-    content,
+    correo,
+    usuario,
+    contenido,
   };
 };
 
 // Actualizar comentario
-export const updateComment = async (id, content) => {
-  await pool.query("UPDATE comments SET content = ? WHERE id = ?", [
-    content,
+export const updateComment = async (id, contenido) => {
+  await pool.query("UPDATE comments SET contenido = ? WHERE id = ?", [
+    contenido,
     id,
   ]);
 };

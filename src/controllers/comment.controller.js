@@ -25,12 +25,12 @@ export const getCommentById = async (req, res) => {
 
 export const createComment = async (req, res) => {
   try {
-    const { post_id, user_id, content } = req.body;
+    const { correo, usuario, contenido } = req.body;
 
     const newComment = await Comment.create({
-      post_id,
-      user_id,
-      content,
+      correo,
+      usuario,
+      contenido,
     });
 
     res.status(201).json(newComment);
@@ -42,7 +42,7 @@ export const createComment = async (req, res) => {
 export const updateComment = async (req, res) => {
   try {
     const { id } = req.params;
-    const { content } = req.body;
+    const { contenido } = req.body;
 
     const comment = await Comment.findByPk(id);
 

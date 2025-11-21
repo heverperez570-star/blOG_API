@@ -10,3 +10,9 @@ ACTIVIDAD 2 node.js
 -crear las interacciones en la base de datos en el modelo
 -crear las rutas necesarias para los favoritos comentarios
 -minimo de ser un CRUD para lla tabla de favoritos comentarios
+
+ACTIVIDAD 3 
+- crear una tabla en la base de datos de favoritos de los blogs
+- controladores
+- modelos
+- rutas
